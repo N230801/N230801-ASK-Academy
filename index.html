@@ -6,6 +6,7 @@
     <!-- - charset="UTF-8" supports different characters and languages.
     - viewport helps your website display properly on mobile devices -->
     <title>ASK Academy</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body >
     <header style="border: solid red; ">
@@ -135,6 +136,22 @@
         <section id="contact" style="border: solid blue;">
             <h2>Contact Us</h2>
             <p>Have questions? Feel free to contact ASK Academy.</p>
+            <h3>Get in Touch</h3>
+            <p>Email: support@askacademy.com</p>
+            <p>We are here to help you with your learning journey.</p>
+            <form>
+                <label for="name">Your Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name">
+                <br><br>
+                <label for="email">Your Email:</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                <br><br>
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message" rows="5" cols="30"
+                placeholder="Enter your message" required></textarea>
+                <br><br>
+                <button type="submit">Send Message</button>
+            </form>
         </section>
     </main>
 </body>
