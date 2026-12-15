@@ -1,3 +1,23 @@
 body {
     background-color: lightyellow;
 }
+
+h2 {
+    color: purple;
+}
+
+h3 {
+    color: red;
+}
+
+.category {
+    color: purple;
+}
+
+.course-card {
+    background-color: lightyellow;
+}
+
+#home {
+    background-color: lavender;
+}
