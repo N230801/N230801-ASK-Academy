@@ -135,3 +135,54 @@ courseLinks.forEach(function(link) {
     });
 
 });
+
+
+// BACKGROUND MUSIC CONTROLS
+
+const backgroundMusic = document.getElementById("backgroundMusic");
+
+const musicOn = document.getElementById("musicOn");
+
+const musicOff = document.getElementById("musicOff");
+
+
+// Play background music
+musicOn.addEventListener("click", function () {
+
+    backgroundMusic.play();
+
+});
+
+
+// Stop background music
+musicOff.addEventListener("click", function () {
+
+    backgroundMusic.pause();
+
+});
+
+// ALERT POPUP
+
+const welcomeBtn = document.getElementById("welcomeBtn");
+
+welcomeBtn.addEventListener("click", function () {
+    alert("Welcome to ASK Academy!");
+});
+
+// CONFIRM POPUP
+
+const exploreBtn = document.getElementById("exploreBtn");
+
+exploreBtn.addEventListener("click", function () {
+
+    let choice = confirm("Do you want to explore our courses?");
+
+    if (choice) {
+        alert("Great! Happy Learning!");
+        window.location.href = "#courses";
+    }
+    else {
+        alert("No problem! Explore whenever you are ready.");
+    }
+
+});
