@@ -1,17 +1,23 @@
+
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- - charset="UTF-8" supports different characters and languages.
-    - viewport helps your website display properly on mobile devices -->
+
     <title>ASK Academy</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
-<body >
-    <header style="border: solid red; ">
+
+<body>
+
+    <!-- HEADER AND NAVIGATION -->
+    <header>
         <nav>
             <h2>ASK Academy</h2>
+
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
@@ -20,49 +26,90 @@
             </ul>
         </nav>
     </header>
-    <br>
+
+
     <main>
 
+        <!-- HOME SECTION -->
+        <section id="home">
 
-        <section id="home" style="border: solid rgb(17, 255, 0);">
             <h1>Welcome to ASK Academy</h1>
+
             <p>Ask. Learn. Grow. Learn new skills for free.</p>
+
             <a href="#courses">Explore Courses</a>
-            <img src="images/hero-image.png" alt="Students learning online at ASK Academy">
+
+            <img
+                src="images/hero-image.png"
+                alt="Students learning online at ASK Academy"
+            >
+
         </section>
-        <br>
 
 
-        <section id="about" style="border:solid rgb(0, 55, 128)">
+        <!-- ABOUT SECTION -->
+        <section id="about">
+
             <h2>About ASK Academy</h2>
-            <p>ASK Academy is a free online learning platform dedicated to
-                helping students and beginners build practical skills in technology and academics
-                without any financial barriers.</p>
+
+            <p>
+                ASK Academy is a free online learning platform dedicated to
+                helping students and beginners build practical skills in
+                technology and academics without any financial barriers.
+            </p>
+
             <h3>Our Mission</h3>
-            <p>To make quality education accessible to every student for free,
-                empowering learners to ask questions, learn continuously, and grow at their own pace.</p>
+
+            <p>
+                To make quality education accessible to every student for free,
+                empowering learners to ask questions, learn continuously,
+                and grow at their own pace.
+            </p>
+
 
             <h3>Our Vision</h3>
-            <p>To build an inclusive learning community where anyone,
-                 anywhere can master modern skills without limits.</p>
+
+            <p>
+                To build an inclusive learning community where anyone,
+                anywhere can master modern skills without limits.
+            </p>
+
+
             <h3>Why Free Education Matters</h3>
-            <p>Education should never be limited by cost. By offering free, structured resources, ASK Academy helps students build confidence and career-ready skills.</p>
+
+            <p>
+                Education should never be limited by cost. By offering free,
+                structured resources, ASK Academy helps students build
+                confidence and career-ready skills.
+            </p>
+
             <ul>
                 <li>100% free access to all courses and study materials</li>
                 <li>Beginner-friendly explanations designed for easy understanding</li>
                 <li>Flexible, self-paced learning anytime, anywhere</li>
             </ul>
+
         </section>
 
 
-        <br>
-        <section id="courses" style="border: solid yellow;">
-            <h2>Our Courses</h2>
-            <p>Explore our free, beginner-friendly courses designed to build your skills step by step.</p>
-            <article class="course-card" style ="border: solid yellowgreen;">
+        <!-- COURSES SECTION -->
+        <section id="courses">
 
-                <img src="images/course-images/html-course.png"
-                    alt="HTML and CSS course">
+            <h2>Our Courses</h2>
+
+            <p>
+                Explore our free, beginner-friendly courses designed
+                to build your skills step by step.
+            </p>
+
+
+            <!-- HTML AND CSS COURSE -->
+            <article class="course-card">
+
+                <img
+                    src="images/course-images/html-course.png"
+                    alt="HTML and CSS course"
+                >
 
                 <h3>HTML & CSS Fundamentals</h3>
 
@@ -76,10 +123,15 @@
                 <a href="#">Explore Course</a>
 
             </article>
-            <article class="course-card" style="border: solid red;">
 
-                <img src="images/course-images/python-course.png"
-                    alt="Python Programming">
+
+            <!-- PYTHON COURSE -->
+            <article class="course-card">
+
+                <img
+                    src="images/course-images/python-course.png"
+                    alt="Python Programming"
+                >
 
                 <h3>Python Programming</h3>
 
@@ -93,10 +145,15 @@
                 <a href="#">Explore Course</a>
 
             </article>
-            <article class="course-card" style="border: solid rgb(255, 160, 27);">
 
-                <img src="images/course-images/javascript-course.png"
-                    alt="JavaScript Programming">
+
+            <!-- JAVASCRIPT COURSE -->
+            <article class="course-card">
+
+                <img
+                    src="images/course-images/javascript-course.png"
+                    alt="JavaScript Programming"
+                >
 
                 <h3>JavaScript Fundamentals</h3>
 
@@ -112,10 +169,13 @@
             </article>
 
 
-            <article class="course-card" style="border: solid rgb(7, 129, 78);">
+            <!-- C PROGRAMMING COURSE -->
+            <article class="course-card">
 
-                <img src="images/course-images/c-course.png"
-                    alt="C Programming">
+                <img
+                    src="images/course-images/c-course.png"
+                    alt="C Programming"
+                >
 
                 <h3>C Programming</h3>
 
@@ -129,30 +189,78 @@
                 <a href="#">Explore Course</a>
 
             </article>
+
         </section>
 
-        <br>
 
-        <section id="contact" style="border: solid blue;">
+        <!-- CONTACT SECTION -->
+        <section id="contact">
+
             <h2>Contact Us</h2>
-            <p>Have questions? Feel free to contact ASK Academy.</p>
+
+            <p>
+                Have questions? Feel free to contact ASK Academy.
+            </p>
+
             <h3>Get in Touch</h3>
+
             <p>Email: support@askacademy.com</p>
-            <p>We are here to help you with your learning journey.</p>
+
+            <p>
+                We are here to help you with your learning journey.
+            </p>
+
+
+            <!-- CONTACT FORM -->
             <form>
+
                 <label for="name">Your Name:</label>
-                <input type="text" id="name" name="name" placeholder="Enter your name">
-                <br><br>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                >
+
+
                 <label for="email">Your Email:</label>
-                <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                <br><br>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
                 <label for="message">Your Message:</label>
-                <textarea id="message" name="message" rows="5" cols="30"
-                placeholder="Enter your message" required></textarea>
-                <br><br>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    cols="30"
+                    placeholder="Enter your message"
+                    required
+                ></textarea>
+
+
                 <button type="submit">Send Message</button>
+
             </form>
+
         </section>
+
     </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 ASK Academy. All rights reserved.</p>
+        <p>Ask. Learn. Grow.</p>
+    </footer>
+
 </body>
 </html>
