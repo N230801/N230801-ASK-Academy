@@ -8,7 +8,17 @@
 
     <title>ASK Academy</title>
 
-    <link rel="stylesheet" href="style.css">
+    <!-- External CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        /* Small internal CSS demonstration */
+        .lab-highlight {
+            color: #4b238a;
+            text-align: center;
+        }
+    </style>
 </head>
 
 <body>
@@ -37,10 +47,13 @@
 
             <p>Ask. Learn. Grow. Learn new skills for free.</p>
 
-            <a href="#courses">Explore Courses</a>
+            <!-- Inline CSS demonstration -->
+            <a href="#courses" style="background-color: #ffd43b; color: #351568;">
+                Explore Courses
+            </a>
 
             <img
-                src="assets/hero-image.png"
+                src="images/hero-image.png"
                 alt="Students learning online at ASK Academy"
             >
 
@@ -50,7 +63,7 @@
         <!-- ABOUT SECTION -->
         <section id="about">
 
-            <h2>About ASK Academy</h2>
+            <h2 class="lab-highlight">About ASK Academy</h2>
 
             <p>
                 ASK Academy is a free online learning platform dedicated to
@@ -107,7 +120,7 @@
             <article class="course-card">
 
                 <img
-                    src="assets/course-images/html-course.png"
+                    src="images/course-images/html-course.png"
                     alt="HTML and CSS course"
                 >
 
@@ -129,7 +142,7 @@
             <article class="course-card">
 
                 <img
-                    src="assets/course-images/python-course.png"
+                    src="images/course-images/python-course.png"
                     alt="Python Programming"
                 >
 
@@ -151,7 +164,7 @@
             <article class="course-card">
 
                 <img
-                    src="assets/course-images/javascript-course.png"
+                    src="images/course-images/javascript-course.png"
                     alt="JavaScript Programming"
                 >
 
@@ -173,7 +186,7 @@
             <article class="course-card">
 
                 <img
-                    src="assets/course-images/c-course.png"
+                    src="images/course-images/c-course.png"
                     alt="C Programming"
                 >
 
@@ -261,6 +274,23 @@
         <p>&copy; 2026 ASK Academy. All rights reserved.</p>
         <p>Ask. Learn. Grow.</p>
     </footer>
+
+
+    <!-- Inline JavaScript demonstration -->
+    <button onclick="alert('Welcome to ASK Academy!')">
+        Welcome Message
+    </button>
+
+
+    <!-- Internal JavaScript demonstration -->
+    <script>
+        // Internal JavaScript example
+        console.log("Welcome to ASK Academy!");
+    </script>
+
+
+    <!-- External JavaScript -->
+    <script src="js/script.js" defer></script>
 
 </body>
 </html>
